@@ -1,142 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Department of Education (DepEd)</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>PUBG Mobile Fan Page</title>
   <style>
-    /* Reset and basic styling */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: "Segoe UI", sans-serif;
-    }
-
-    body {
-      background-color: #f4f4f4;
-      color: #333;
-      line-height: 1.6;
-    }
-
-    header {
-      background-color: #003366;
-      color: #fff;
-      padding: 20px 0;
-      text-align: center;
-    }
-
-    header h1 {
-      margin-bottom: 5px;
-      font-size: 2em;
-    }
-
-    nav {
-      background-color: #0055a5;
-      display: flex;
-      justify-content: center;
-      padding: 10px 0;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      padding: 10px 20px;
-      transition: background-color 0.3s ease;
-    }
-
-    nav a:hover {
-      background-color: #003f7f;
-    }
-
-    .container {
-      max-width: 1100px;
-      margin: 30px auto;
-      padding: 0 20px;
-    }
-
-    section {
-      margin-bottom: 40px;
-    }
-
-    section h2 {
-      color: #003366;
-      margin-bottom: 10px;
-      border-bottom: 2px solid #0055a5;
-      padding-bottom: 5px;
-    }
-
-    footer {
-      background-color: #003366;
-      color: #fff;
-      text-align: center;
-      padding: 15px 0;
-      position: relative;
-      bottom: 0;
-      width: 100%;
-    }
-
-    @media (max-width: 600px) {
-      nav {
-        flex-direction: column;
-      }
-
-      nav a {
-        padding: 10px;
-      }
+    /* reset & global */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #000; color: #fff; }
+    a { text-decoration: none; color: inherit; }
+    /* navbar */
+    header { background: #111; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    .logo { color: #feca1b; font-size: 1.5rem; font-weight: bold; }
+    nav ul { list-style: none; display: flex; gap: 1.5rem; }
+    nav ul li a:hover { color: #feca1b; }
+    /* hero */
+    .hero { height: 60vh; background: url('https://wallpapercave.com/wp/wp3276795.jpg') center/cover no-repeat; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 1rem; }
+    .hero h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+    .hero p { font-size: 1.2rem; margin-bottom: 1.5rem; max-width: 600px; }
+    .btn { background: #feca1b; color: #000; padding: 0.75rem 1.5rem; border-radius: 5px; font-weight: bold; transition: background 0.3s; }
+    .btn:hover { background: #e0b018; }
+    /* sections */
+    section { padding: 3rem 2rem; }
+    section h2 { font-size: 2rem; margin-bottom: 1rem; color: #feca1b; }
+    section p, li { line-height: 1.5; margin-bottom: 0.75rem; }
+    #features ul { list-style: disc inside; }
+    /* footer */
+    footer { text-align: center; padding: 1.5rem; background: #111; font-size: 0.9rem; }
+    /* responsive nav toggle */
+    .menu-toggle { display: none; font-size: 1.5rem; cursor: pointer; }
+    @media (max-width: 768px) {
+      nav ul { display: none; flex-direction: column; background: #222; position: absolute; top: 100%; right: 0; width: 200px; }
+      nav ul.show { display: flex; }
+      .menu-toggle { display: block; color: #feca1b; }
     }
   </style>
 </head>
 <body>
-
   <header>
-    <h1>Balbalan National High School (DepEd)</h1>
-    <p>Republic of the Philippines</p>
+    <div class="logo">PUBG Mobile</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#download">Download</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <nav>
-    <a href="#about">About</a>
-    <a href="#programs">Programs</a>
-    <a href="#news">News</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <section class="hero">
+    <h1>Welcome to the Battlegrounds</h1>
+    <p>Experience the thrill of PUBG Mobile — intense royale action, realistic graphics, and nonstop competition.</p>
+    <a href="#download" class="btn">Download Now</a>
+  </section>
 
-  <div class="container">
-    <section id="about">
-      <h2>About Balbalan NHS</h2>
-      <p>
-        The Balbalan National High School formulates, implements, and coordinates policies, plans, programs, and projects in the areas of formal and non-formal basic education. It supervises all elementary and secondary education institutions, including alternative learning systems.
-      </p>
-    </section>
+  <section id="overview">
+    <h2>Game Overview</h2>
+    <p>PUBG Mobile is a 100‑player battle royale where survival is the only goal.</p>
+  </section>
 
-    <section id="programs">
-      <h2>Programs & Services</h2>
-      <ul>
-        <li>K to 12 Basic Education Program</li>
-        <li>Alternative Learning System (ALS)</li>
-        <li>Brigada Eskwela</li>
-        <li>School-Based Feeding Program</li>
-        <li>National Achievement Test (NAT)</li>
-      </ul>
-    </section>
+  <section id="features">
+    <h2>Features</h2>
+    <ul>
+      <li>Ultra‑realistic graphics and sound immersion</li>
+      <li>Wide variety of weapons, gear and vehicles</li>
+      <li>Multiple game modes: TPP/ FPP, squads, Solo, Ranked</li>
+      <li>Seasonal events, Royale Pass, arena mode</li>
+    </ul>
+  </section>
 
-    <section id="news">
-      <h2>Latest News</h2>
-      <p><strong>August 2025:</strong> DepEd launches new digital learning platform for rural schools.</p>
-      <p><strong>July 2025:</strong> Nationwide Brigada Eskwela cleanup drive successful with generous volunteers.</p>
-    </section>
-
-    <section id="contact">
-      <h2>Contact Information</h2>
-      <p>Email: Bnhs@deped.gov.ph</p>
-      <p>Phone: (02) 8633-1942</p>
-      <p>Address: DepEd Complex, Salegseg., Balbalan, Kalinga , Philippines</p>
-    </section>
-  </div>
+  <section id="download">
+    <h2>Download</h2>
+    <p>Get PUBG Mobile on your device:</p>
+    <a href="https://play.google.com/store/apps/details?id=com.tencent.ig" class="btn">Google Play</a>
+    <a href="https://apps.apple.com/app/id1330123889" class="btn">App Store</a>
+  </section>
 
   <footer>
-    &copy; 2025 Department of Education. All rights reserved.
+    &copy; 2025 PUBG Mobile Fan Page. All rights reserved.
   </footer>
 
+  <script>
+    document.getElementById('menu-toggle').addEventListener('click', () => {
+      document.getElementById('nav-links').classList.toggle('show');
+    });
+  </script>
 </body>
 </html>
